@@ -141,6 +141,7 @@
 
 .point h4 {
     color: hsl(211 18% 68%);
+    font-weight: 400;
     text-transform: uppercase;font-family: var(--fontFamilyJetBrains);
 }
 

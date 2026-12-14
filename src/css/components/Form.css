@@ -11,6 +11,149 @@
 .form {
     width: 550px;
     height: 100%;
-    padding: 30px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
     border: 1px solid white;
+    background-color: hsl(210 39% 7%);
+}
+
+/* Header - Form */
+
+.title__form {
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0px 0px 10px;
+    padding: 0px 0px 20px;
+}
+
+.title__form p {
+    color: var(--textWhite);
+    font-size: 15px;
+    font-weight: 200;
+    text-align: start;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    font-family: var(--fontFamilyJetBrains);
+}
+
+.title__form span {
+    color: var(--textGray);
+    font-size: 15px;
+    font-weight: 200;
+    text-align: end;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    font-family: var(--fontFamilyJetBrains);
+}
+
+/* Info - Form */
+
+.container__info__inputs {
+    gap: 30px;
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid red;
+    margin: 0px 0px 20px;
+}
+
+.input {
+    width: 100%;
+    height: auto;
+    border: 1px solid white;
+}
+
+.container__label {
+    gap: 4px;
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    margin: 0px 0px 5px;
+}
+
+.container__label label {
+    color: hsl(211 13% 55%);
+    font-size: 14px;
+    font-weight: 600;
+    text-align: start;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    font-family: var(--fontFamilyJetBrains);
+}
+
+.input input {
+    width: 100%;
+    height: auto;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: 500;
+    text-align: start;
+    transition: .3s ease-in-out;
+    outline: none;
+    color: var(--textWhite);
+    background-color: transparent;
+    border: 1px solid hsl(211 13% 55%);
+    font-family: var(--fontFamilyJetBrains);
+}
+
+.input input:focus {
+    border: 1px solid var(--borderGreen);
+}
+
+::placeholder {
+    color: hsl(210 18% 42%);
+}
+
+.container__password {
+    width: 100%;
+    height: auto;
+    position: relative;
+    border: 1px solid white;
+}
+
+.container__password img {
+    width: 20px;
+    height: 20px;
+    top: 50%;
+    right: 12px;
+    position: absolute;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+.container__terms {
+    gap: 10px;
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+
+.container__terms input {
+    width: 17px;
+    height: 17px;
+    outline: none;
+    background: transparent;
+    transition: .3s ease-in-out;
+}
+
+.container__terms p {
+    color: hsl(211 13% 55%);
+    font-size: 15px;
+    font-weight: 500;
+    text-align: start;
+    font-family: var(--fontFamilyJetBrains);
+}
+
+.container__terms p span {
+    color: hsl(77 90% 59%);
+    font-weight: 500;
 }

@@ -17,25 +17,25 @@ const Form = () => {
                     <div className="input">
                         <div className="container__label">
                             <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="hsl(77 90% 59%)" viewBox="0 0 24 24" ><path d="M10.21 6.29 8.8 7.7l4.29 4.29-4.29 4.29 1.41 1.41 5-5a.996.996 0 0 0 0-1.41l-5-5Z"></path></svg>
-                            <label>Callsign</label>
+                            <label htmlFor='callsign'>Callsign</label>
                         </div>
-                        <input type='text' name='name' placeholder='e.g. Vortex_07'/>
+                        <input type='text' name='name' id='callsign' autoComplete='nickname' placeholder='e.g. Vortex_07'/>
                         <span className='requirement'></span>
                     </div>
                     <div className="input">
                         <div className="container__label">
                             <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="hsl(77 90% 59%)" viewBox="0 0 24 24" ><path d="M10.21 6.29 8.8 7.7l4.29 4.29-4.29 4.29 1.41 1.41 5-5a.996.996 0 0 0 0-1.41l-5-5Z"></path></svg>
-                            <label>Email</label>
+                            <label htmlFor='email'>Email</label>
                         </div>
-                        <input type='email' name='email' placeholder='you@exameple.com'/>
+                        <input type='email' name='email' id='email' autoComplete='email' placeholder='you@exameple.com'/>
                     </div>
                     <div className="input">
                         <div className="container__label">
                             <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="hsl(77 90% 59%)" viewBox="0 0 24 24" ><path d="M10.21 6.29 8.8 7.7l4.29 4.29-4.29 4.29 1.41 1.41 5-5a.996.996 0 0 0 0-1.41l-5-5Z"></path></svg>
-                            <label>Password</label>
+                            <label htmlFor='password'>Password</label>
                         </div>
                         <div className="container__password">
-                            <input type='password' name='password'/>
+                            <input type='password' name='password' id='password' autoComplete='new-password'/>
                             <img src={IconEyes} alt="IconEyes" />
                         </div>
                         <span>At least 8 characters</span>
@@ -43,16 +43,16 @@ const Form = () => {
                     <div className="input">
                         <div className="container__label">
                             <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="hsl(77 90% 59%)" viewBox="0 0 24 24" ><path d="M10.21 6.29 8.8 7.7l4.29 4.29-4.29 4.29 1.41 1.41 5-5a.996.996 0 0 0 0-1.41l-5-5Z"></path></svg>
-                            <label>Confirm Password</label>
+                            <label htmlFor='confirmPassword'>Confirm Password</label>
                         </div>
                         <div className="container__password">
-                            <input type='password' name='password'/>
+                            <input type='password' name='password' id='confirmPassword' autoComplete='new-password'/>
                             <img src={IconEyes} alt="IconEyes" />
                         </div>
                     </div>
                 </div>
                 <div className="container__terms">
-                    <input type='checkbox' name='checkbox'/>
+                    <input type='checkbox' name='terms'id='terms'/>
                     <p>
                         I accept the <span>Terms</span> and <span>Privacy Policy</span>
                     </p>
